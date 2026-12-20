@@ -15,3 +15,7 @@ Home shows your Books (EPUBs and PDFs) and a Series row (your Readwise tags); ta
 (https://github.com/pisshammy/HammyExtensions, see `LICENSE-HammyExtensions`).
 Additions live in `src/HitomiPlus/plus.ts`: a gallery type picker (Artist CG, Game CG and
 Image Set by default) in settings and in the search filters, and a fixed block on content involving minors.
+
+## Atsumaru (Fixed)
+
+`src/AtsumaruFix` is a fork of Inkdex's Atsumaru extension (https://github.com/inkdex/general-extensions, GPL-3.0, see `LICENSE-inkdex-general-extensions`). It matches both "Manwha" and "Manhwa", since atsu.moe changed the spelling.
