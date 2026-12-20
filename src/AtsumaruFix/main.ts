@@ -57,4 +57,4 @@ applyMixins(AtsumaruExtension, [
   SettingsFormProvider,
 ]);
 
-export const Atsumaru = new AtsumaruExtension();
+export const AtsumaruFix = new AtsumaruExtension();

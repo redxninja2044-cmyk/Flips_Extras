@@ -7,7 +7,7 @@ import { ContentRating, SourceIntents } from "@paperback/types";
 export default {
   name: "Atsumaru (Fixed)",
   description: "atsu.moe",
-  version: "1.0.0-alpha.26",
+  version: "1.0.0-alpha.27",
   icon: "icon.png",
   language: "en",
   contentRating: ContentRating.EVERYONE,
