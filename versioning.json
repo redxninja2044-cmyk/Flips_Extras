@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-29T05:44:56.416Z",
+  "buildTime": "2026-12-29T05:51:32.983Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.95",
     "types": "1.0.0-alpha.95"
@@ -75,6 +75,30 @@
         }
       ],
       "id": "MadaraDexBrowse"
+    },
+    {
+      "name": "NHentai (Favorites)",
+      "description": "nhentai.net with your account favorites. Fork of pisshammy's NHentai.",
+      "version": "3.3.0-fav.1",
+      "icon": "icon.png",
+      "language": "multi",
+      "contentRating": "ADULT",
+      "capabilities": [
+        4,
+        64,
+        1,
+        32,
+        16,
+        8
+      ],
+      "badges": [],
+      "developers": [
+        {
+          "name": "pisshammy",
+          "website": "$0hammy0 cashapp"
+        }
+      ],
+      "id": "NHentaiFavorites"
     },
     {
       "name": "Readwise Reader",
