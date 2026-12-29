@@ -19,3 +19,7 @@ Image Set by default) in settings and in the search filters, and a fixed block o
 ## Atsumaru (Fixed)
 
 `src/AtsumaruFix` is a fork of Inkdex's Atsumaru extension (https://github.com/inkdex/general-extensions, GPL-3.0, see `LICENSE-inkdex-general-extensions`). It matches both "Manwha" and "Manhwa", since atsu.moe changed the spelling.
+
+## MadaraDex (Browse)
+
+`src/MadaraDexBrowse` is a browse-only extension for madaradex.org's 2026 redesign: search, genre/type/status filters, latest updates and chapter lists. The site only shows page images in its own verified reader, so opening a chapter gives a link to it on the website. The icon comes from Inkdex's madara-extensions (https://github.com/inkdex/madara-extensions).
