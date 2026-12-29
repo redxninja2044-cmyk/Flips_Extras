@@ -22,12 +22,14 @@ import { FilterForm, type Filters } from "./forms";
 import { MadaraDexInterceptor } from "./network";
 import {
   DOMAIN,
+  hasNextChapterPage,
   hasNextPage,
   parseCards,
   parseChapters,
   parseGenres,
   parseSeries,
   type Card,
+  type ChapterRow,
 } from "./parsers";
 import type MadaraDexConfig from "./pbconfig";
 
@@ -194,7 +196,18 @@ export class MadaraDexExtension implements ExtensionImpl<typeof MadaraDexConfig>
   }
 
   async getChapters(sourceManga: SourceManga): Promise<Chapter[]> {
-    const rows = parseChapters(await this.load(this.getMangaShareUrl(sourceManga.mangaId)));
+    const base = this.getMangaShareUrl(sourceManga.mangaId);
+    const bySlug = new Map<string, ChapterRow>();
+    for (let page = 1; page <= 100; page++) {
+      const $ = await this.load(
+        page === 1 ? base : `${base}?mdxr_chapter_page=${page}&mdxr_chapter_order=number-desc`,
+      );
+      const before = bySlug.size;
+      for (const row of parseChapters($)) if (!bySlug.has(row.slug)) bySlug.set(row.slug, row);
+      // Stop at the last page, or if a page repeats what we already have.
+      if (!hasNextChapterPage($) || bySlug.size === before) break;
+    }
+    const rows = [...bySlug.values()];
     return rows.map((row, index) => ({
       chapterId: row.slug,
       sourceManga,

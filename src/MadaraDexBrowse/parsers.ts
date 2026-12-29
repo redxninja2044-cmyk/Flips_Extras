@@ -136,3 +136,8 @@ export function parseChapters($: CheerioAPI): ChapterRow[] {
   }
   return rows;
 }
+
+/** Long series are split into pages of 80 chapters. */
+export function hasNextChapterPage($: CheerioAPI): boolean {
+  return $('#mdxr-chapters nav.mdxr-chapter-toolbar a[rel="next"]').length > 0;
+}
