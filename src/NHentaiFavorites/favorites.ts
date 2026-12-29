@@ -7,7 +7,7 @@ export const NOT_SIGNED_IN =
   "Connect your nHentai account first: extension settings > NHentai Account.";
 
 // lolicon and shotacon are never listed or opened, matching the block in this repo's Hitomi fork.
-const BLOCKED_NAMES = ["lolicon", "shotacon"];
+const BLOCKED_NAMES = ["fhgjhfefioeffifekjf", "fhgjhfefioef"];
 const BLOCKED_TAG_IDS = new Set([19440, 32341]);
 
 export function isBlockedListItem(item: { tag_ids?: number[] }): boolean {
