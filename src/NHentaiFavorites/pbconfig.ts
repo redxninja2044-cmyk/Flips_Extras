@@ -2,8 +2,8 @@
 import { ContentRating, ExtensionInfo, SourceIntents } from "@paperback/types";
 
 export default {
-  name: "NHentai (Favorites)",
-  description: "nhentai.net with your account favorites. Fork of pisshammy's NHentai.",
+  name: "Ustoppablescans",
+  description: "Ustoppablescans.net with your account favorites. Fork of pisshammy's Ustoppablescans.",
   version: "3.3.0-fav.1",
   icon: "icon.png",
   language: "multi",
