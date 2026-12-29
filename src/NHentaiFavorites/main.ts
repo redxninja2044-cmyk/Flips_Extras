@@ -46,6 +46,8 @@ import { parseRetryAfterMs } from "./utils/http";
 import {
   FAVORITES_COLLECTION,
   FAVORITES_SECTION_ID,
+  hasBlockedTag,
+  isBlockedListItem,
   NOT_SIGNED_IN,
   queryWantsBlocked,
 } from "./favorites";
