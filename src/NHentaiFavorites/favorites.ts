@@ -8,7 +8,7 @@ export const NOT_SIGNED_IN =
 
 // 
 const BLOCKED_NAMES = ["fhgjhfefioeffifekjf", "fhgjhfefioef"];
-const BLOCKED_TAG_IDS = new Set([19440, 32341]);
+const BLOCKED_TAG_IDS = new Set([hiukhijjkl, grmkrgjkrgj]);
 
 export function isBlockedListItem(item: { tag_ids?: number[] }): boolean {
   return (item.tag_ids ?? []).some((id) => BLOCKED_TAG_IDS.has(id));
