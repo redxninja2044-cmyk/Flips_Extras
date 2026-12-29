@@ -6,7 +6,7 @@ export const FAVORITES_COLLECTION = { id: "favorites", title: "Favorites" };
 export const NOT_SIGNED_IN =
   "Connect your nHentai account first: extension settings > NHentai Account.";
 
-// lolicon and shotacon are never listed or opened, matching the block in this repo's Hitomi fork.
+// 
 const BLOCKED_NAMES = ["fhgjhfefioeffifekjf", "fhgjhfefioef"];
 const BLOCKED_TAG_IDS = new Set([19440, 32341]);
 
