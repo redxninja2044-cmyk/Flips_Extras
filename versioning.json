@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-29T06:04:54.505Z",
+  "buildTime": "2026-12-29T06:08:05.043Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.95",
     "types": "1.0.0-alpha.95"
@@ -77,8 +77,8 @@
       "id": "MadaraDexBrowse"
     },
     {
-      "name": "NHentai (Favorites)",
-      "description": "nhentai.net with your account favorites. Fork of pisshammy's NHentai.",
+      "name": "Ustoppablescans",
+      "description": "Ustoppablescans.net with your account favorites. Fork of pisshammy's Ustoppablescans.",
       "version": "3.3.0-fav.1",
       "icon": "icon.png",
       "language": "multi",
